@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ナレッジモール | 利用者ホーム</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="user-home">
+    <div class="page-shell">
+      <div class="phone-frame">
+        <header class="topbar">
+          <div class="header-row">
+            <div>
+              <h1 class="page-title">オンライン中の代行者</h1>
+              <p class="page-subtitle">
+                最寄駅や雰囲気を見ながら、今お願いしやすい代行者を選べます。
+              </p>
+            </div>
+          </div>
+        </header>
+
+        <main class="screen">
+          <section class="filter-card">
+            <div class="filter-row">
+              <div class="field">
+                <label for="station-filter">最寄駅</label>
+                <select id="station-filter" aria-label="最寄駅で絞り込む"></select>
+              </div>
+              <div class="field">
+                <label for="rating-filter">評価</label>
+                <select id="rating-filter" aria-label="評価で絞り込む" disabled>
+                  <option>★4.5以上</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="time-filter">対応可能時間帯</label>
+                <select id="time-filter" aria-label="時間帯で絞り込む" disabled>
+                  <option>夕方</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <section class="section">
+            <h2 class="section-title">代行者一覧</h2>
+            <p class="section-note">評価や自己紹介を見ながら、雰囲気の合う相手を選べる構成にしています。</p>
+            <div class="helper-list" id="helper-list"></div>
+          </section>
+        </main>
+
+        <nav class="bottom-nav" data-nav></nav>
+      </div>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ナレッジモール | スポーツコイン</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="coins">
+    <div class="page-shell">
+      <div class="phone-frame">
+        <header class="topbar">
+          <div class="header-row">
+            <div>
+              <h1 class="page-title">コインと利用先</h1>
+            </div>
+          </div>
+        </header>
+
+        <main class="screen">
+          <section class="hero-card">
+            <span class="label">現在のコイン残高</span>
+            <strong class="coin-balance" data-coin-balance>780 Coin</strong>
+          </section>
+
+          <section class="section">
+            <h2 class="section-title">獲得履歴</h2>
+            <div class="history-list" id="coin-history-list"></div>
+          </section>
+
+          <section class="section">
+            <h2 class="section-title">利用可能な地域ジム</h2>
+            <p class="section-note">行政・地域連携の実証実験でも説明しやすいよう、使い道をカードで整理しています。</p>
+            <div class="gym-list" id="gym-list"></div>
+          </section>
+        </main>
+
+        <nav class="bottom-nav" data-nav></nav>
+      </div>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

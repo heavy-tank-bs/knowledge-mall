@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ナレッジモール | 新規登録</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="register">
+    <div class="page-shell">
+      <div class="phone-frame">
+        <header class="topbar">
+          <div class="header-row">
+            <div>
+              <h1 class="page-title">新規登録</h1>
+              <p class="page-subtitle">利用区分と基本情報を入力してアカウントを作成します。</p>
+            </div>
+          </div>
+        </header>
+
+        <main class="screen">
+          <section class="section">
+            <form class="card auth-card" id="register-form">
+              <div class="field">
+                <label>利用区分</label>
+                <div class="role-switch role-radio-group">
+                  <label class="role-option">
+                    <input type="radio" name="register-role" value="user" checked />
+                    <span class="chip-button role-chip">サービス利用者</span>
+                  </label>
+                  <label class="role-option">
+                    <input type="radio" name="register-role" value="helper" />
+                    <span class="chip-button role-chip">買い物代行者</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="field" style="margin-top: 12px;">
+                <label for="register-name">ユーザー名</label>
+                <input id="register-name" type="text" placeholder="例: 山田 花" required />
+              </div>
+
+              <div class="field" style="margin-top: 12px;">
+                <label for="register-station">最寄り駅</label>
+                <input id="register-station" type="text" placeholder="例: 日吉" required />
+              </div>
+
+              <div class="field" style="margin-top: 12px;">
+                <label for="register-email">メールアドレス</label>
+                <input id="register-email" type="email" placeholder="example@mail.com" required />
+              </div>
+
+              <div class="field" style="margin-top: 12px;">
+                <label for="register-password">パスワード</label>
+                <input id="register-password" type="password" placeholder="6文字以上で入力してください" required />
+              </div>
+
+              <p class="section-note hidden" data-auth-message style="margin-top: 14px;"></p>
+
+              <div class="actions" style="margin-top: 18px;">
+                <button class="btn btn-block" type="submit" data-auth-submit>登録する</button>
+                <a class="btn-secondary btn-block" href="index.html">戻る</a>
+              </div>
+            </form>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

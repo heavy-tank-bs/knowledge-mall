@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ナレッジモール | スーパー選択</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="store-select">
+    <div class="page-shell">
+      <div class="phone-frame">
+        <header class="topbar">
+          <div class="header-row">
+            <div>
+              <h1 class="page-title">スーパーを選ぶ</h1>
+              <p class="page-subtitle">
+                依頼する店舗を先に決めてから、商品一覧へ進む流れにしています。
+              </p>
+            </div>
+          </div>
+        </header>
+
+        <main class="screen">
+          <section class="hero-card">
+            <h2 class="section-title" data-store-helper>森田 健 さんが対応予定</h2>
+            <p class="section-note" data-store-helper-meta>武蔵小杉駅 / 対応時間 17:00-21:00</p>
+          </section>
+
+          <section class="section">
+            <h2 class="section-title">利用可能なスーパー</h2>
+            <div class="store-list" id="store-list"></div>
+          </section>
+        </main>
+
+        <nav class="bottom-nav" data-nav></nav>
+      </div>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ナレッジモール | AI相談</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="ai-chat">
+    <div class="page-shell">
+      <div class="phone-frame">
+        <header class="topbar">
+          <div class="header-row">
+            <div>
+              <h1 class="page-title">健康行動の相談チャット</h1>
+              <p class="page-subtitle">やさしい相談導線で、ジムや運動への心理的ハードルを下げる想定です。</p>
+            </div>
+          </div>
+        </header>
+
+        <main class="screen">
+          <section class="chat-note">
+            筋トレメニューや体調に合わせた運動内容を相談できます。チャット形式で気軽に質問してください。
+          </section>
+
+          <section class="section">
+            <h2 class="section-title">プリセット質問</h2>
+            <div class="preset-row">
+              <button class="chip-button" data-preset="初心者向けの筋トレメニューを教えて">初心者向けの筋トレメニューを教えて</button>
+              <button class="chip-button" data-preset="今日の疲労感に合わせた運動を知りたい">今日の疲労感に合わせた運動を知りたい</button>
+              <button class="chip-button" data-preset="ジムに行くのが不安です">ジムに行くのが不安です</button>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="chat-window" id="chat-window" aria-live="polite"></div>
+          </section>
+
+          <section class="section">
+            <form id="chat-form" class="card">
+              <div class="field">
+                <label for="chat-input">相談内容</label>
+                <textarea id="chat-input" placeholder="今日は少し疲れているので、軽めの運動を知りたいです。"></textarea>
+              </div>
+              <div class="actions" style="margin-top: 14px;">
+                <button class="btn btn-block" type="submit">送信する</button>
+              </div>
+            </form>
+          </section>
+        </main>
+
+        <nav class="bottom-nav" data-nav></nav>
+      </div>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

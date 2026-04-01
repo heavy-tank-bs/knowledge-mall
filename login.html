@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ナレッジモール | ログイン</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="login">
+    <div class="page-shell">
+      <div class="phone-frame">
+        <header class="topbar">
+          <div class="header-row">
+            <div>
+              <h1 class="page-title">ログイン</h1>
+              <p class="page-subtitle">登録済みのメールアドレスとパスワードを入力してください。</p>
+            </div>
+          </div>
+        </header>
+
+        <main class="screen">
+          <section class="section">
+            <form class="card auth-card" id="login-form">
+              <div class="card" style="margin-bottom: 16px;">
+                <p class="section-title">ダミーアカウント</p>
+                <p class="section-note">Firebase 接続前の確認用として、そのままログインできる初期アカウントです。</p>
+                <div data-seed-accounts></div>
+              </div>
+
+              <div class="field">
+                <label for="login-email">メールアドレス</label>
+                <input id="login-email" type="email" placeholder="example@mail.com" required />
+              </div>
+
+              <div class="field" style="margin-top: 12px;">
+                <label for="login-password">パスワード</label>
+                <input id="login-password" type="password" placeholder="パスワードを入力" required />
+              </div>
+
+              <p class="section-note hidden" data-auth-message style="margin-top: 14px;"></p>
+
+              <div class="actions" style="margin-top: 18px;">
+                <button class="btn btn-block" type="submit" data-auth-submit>ログインする</button>
+                <a class="btn-secondary btn-block" href="index.html">戻る</a>
+              </div>
+            </form>
+          </section>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ナレッジモール | 代行者ホーム</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="helper-home">
+    <div class="page-shell">
+      <div class="phone-frame">
+        <header class="topbar">
+          <div class="header-row">
+            <div>
+              <h1 class="page-title">代行者ホーム</h1>
+              <p class="page-subtitle">地域貢献の活動状況と、スポーツコイン活用の流れを一画面で確認できます。</p>
+            </div>
+          </div>
+        </header>
+
+        <main class="screen">
+          <section class="hero-card">
+            <p class="section-note">こんにちは、<strong data-helper-greeting>森田 健</strong>さん</p>
+            <div class="card-head">
+              <div>
+                <h2 class="section-title" data-helper-name>森田 健</h2>
+                <p class="section-note" data-helper-station>武蔵小杉駅</p>
+              </div>
+              <span class="tag blue" data-helper-rating>★4.9</span>
+            </div>
+            <p class="section-note" data-helper-intro>
+              週末はランニング指導もしています。丁寧な連絡とスムーズなお届けを心がけています。
+            </p>
+            <div class="toggle-row" style="margin-top: 16px;">
+              <div>
+                <strong>受付状態</strong>
+                <p class="muted" data-online-label>オンライン中</p>
+              </div>
+              <button class="toggle active" data-online-toggle aria-label="オンライン状態を切り替える"></button>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="stats-grid">
+              <article class="stats-card card">
+                <span class="label">今日の依頼件数</span>
+                <strong class="value" data-today-requests>3件</strong>
+              </article>
+              <article class="stats-card card">
+                <span class="label">累計獲得コイン</span>
+                <strong class="value" data-total-coins>780 Coin</strong>
+              </article>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="card">
+              <div class="card-head">
+                <div>
+                  <h2 class="section-title">現在の依頼一覧</h2>
+                  <p class="section-note">地域の買い物支援が、健康促進のインセンティブに変わる流れを表現しています。</p>
+                </div>
+                <span class="tag">本日</span>
+              </div>
+              <div class="request-list" id="helper-request-list"></div>
+            </div>
+          </section>
+
+          <section class="section">
+            <article class="card">
+              <div class="title-row">
+                <div class="icon-orb">◎</div>
+                <div>
+                  <h2 class="section-title">AI相談</h2>
+                  <p class="section-note">疲労感に応じた提案や筋トレメニューの相談を行えます。</p>
+                </div>
+              </div>
+              <div class="actions" style="margin-top: 14px;">
+                <button class="btn btn-block" data-open-ai>AIに相談する</button>
+              </div>
+            </article>
+          </section>
+        </main>
+
+        <nav class="bottom-nav" data-nav></nav>
+      </div>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

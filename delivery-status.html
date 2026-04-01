@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ナレッジモール | 配達ステータス</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="delivery-status">
+    <div class="page-shell">
+      <div class="phone-frame">
+        <header class="topbar">
+          <div class="header-row">
+            <div>
+              <h1 class="page-title">配達ステータス</h1>
+              <p class="page-subtitle">
+                研究会で見せやすいよう、依頼から完了までを視覚的なステップで表現しています。
+              </p>
+            </div>
+          </div>
+        </header>
+
+        <main class="screen">
+          <section class="hero-card">
+            <div class="summary-grid">
+              <article class="metric">
+                <span class="metric-label">依頼番号</span>
+                <span class="metric-value" data-delivery-order-id>REQ-000000</span>
+              </article>
+              <article class="metric">
+                <span class="metric-label">担当代行者</span>
+                <span class="metric-value" data-delivery-helper>森田 健</span>
+              </article>
+            </div>
+            <p class="section-note" style="margin-top: 12px;">利用スーパー: <strong data-delivery-store>グリーンマート 武蔵小杉</strong></p>
+            <p class="section-note" style="margin-top: 14px;">想定お届け時間: <strong data-delivery-eta>本日 18:40ごろ</strong></p>
+          </section>
+
+          <section class="section">
+            <article class="timeline-card">
+              <h2 class="section-title">進行中のステップ</h2>
+              <div class="step-list" id="step-list"></div>
+            </article>
+          </section>
+
+          <section class="section">
+            <article class="card">
+              <h2 class="section-title" data-current-step-title>依頼中</h2>
+              <p class="section-note" data-current-step-copy>利用者からの依頼内容を確認しています。</p>
+              <div class="actions" style="margin-top: 16px;">
+                <button class="btn btn-block" data-advance-status>次のステータスへ進む</button>
+                <button class="btn-secondary btn-block" data-reset-order>依頼をリセットする</button>
+              </div>
+              <div class="reward-banner hidden" data-reward-banner>
+                <p class="section-title" style="margin-bottom: 8px;">スポーツコインを付与しました</p>
+                <strong data-reward-amount>+120 Sports Coin</strong>
+              </div>
+            </article>
+          </section>
+        </main>
+
+        <nav class="bottom-nav" data-nav></nav>
+      </div>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ナレッジモール | 商品選択</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="products">
+    <div class="page-shell">
+      <div class="phone-frame">
+        <header class="topbar">
+          <div class="header-row">
+            <div>
+              <h1 class="page-title">商品を選ぶ</h1>
+              <p class="page-subtitle">
+                代行者にお願いする商品を選び、依頼内容をそのまま次画面に引き継ぎます。
+              </p>
+            </div>
+          </div>
+        </header>
+
+        <main class="screen">
+          <section class="hero-card responsive-split">
+            <div class="card-head card-stack">
+              <div>
+                <h2 class="section-title" data-selected-helper-name>森田 健</h2>
+                <p class="section-note" data-selected-helper-meta>武蔵小杉駅 / 評価 ★4.9</p>
+              </div>
+              <span class="tag">担当予定</span>
+            </div>
+            <div class="card-head card-stack" style="margin-top: 14px;">
+              <div>
+                <h2 class="section-title" data-selected-store-name>グリーンマート 武蔵小杉</h2>
+                <p class="section-note" data-selected-store-meta>武蔵小杉 / 到着目安 45分</p>
+              </div>
+              <span class="tag blue">選択中のスーパー</span>
+            </div>
+          </section>
+
+          <section class="section">
+            <h2 class="section-title">カテゴリ</h2>
+            <div class="tab-row" id="category-tabs"></div>
+          </section>
+
+          <section class="section">
+            <h2 class="section-title">商品一覧</h2>
+            <div class="product-list" id="product-list"></div>
+          </section>
+
+          <section class="cart-panel">
+            <div class="cart-row">
+              <div>
+                <h2 class="section-title">カート</h2>
+                <p class="cart-summary-text">商品数と合計金額を確認しながら依頼内容をまとめられます。</p>
+              </div>
+              <span class="tag secondary" data-cart-count>0点</span>
+            </div>
+            <div class="cart-row" style="margin: 14px 0 16px;">
+              <span class="muted">合計金額</span>
+              <strong data-cart-total>¥0</strong>
+            </div>
+            <button class="btn btn-block" data-cart-link>依頼内容を確認する</button>
+          </section>
+        </main>
+
+        <nav class="bottom-nav" data-nav></nav>
+      </div>
+    </div>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
